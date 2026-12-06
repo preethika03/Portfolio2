@@ -1,0 +1,45 @@
+:root {
+  /* Dark Cinematic Futuristic Palette */
+  --bg-midnight: #080810;
+  --bg-obsidian: #10101C;
+  --bg-navy: #15172A;
+  --bg-plum: #251A36;
+
+  --accent-violet: #916BFF;
+  --accent-lavender: #B69AFF;
+  --accent-blue: #729CFF;
+
+  --text-primary: #F5F3FA;
+  --text-muted: #A5A1B4;
+  --text-dim: #7C778E;
+
+  /* Glass & Borders */
+  --glass-bg: rgba(16, 16, 28, 0.62);
+  --glass-elevated: rgba(21, 23, 42, 0.72);
+  --glass-border: rgba(182, 154, 255, 0.18);
+  --glass-border-strong: rgba(145, 107, 255, 0.42);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-y: clamp(4.75rem, 8.5vw, 7.5rem);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Shadows & Glows */
+  --shadow-card: 0 22px 55px rgba(4, 4, 12, 0.55);
+  --glow-violet: 0 0 38px rgba(145, 107, 255, 0.24);
+  --glow-blue: 0 0 36px rgba(114, 156, 255, 0.2);
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+}
